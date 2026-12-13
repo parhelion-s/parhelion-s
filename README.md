@@ -27,7 +27,7 @@
   <br>
 
   <img
-    src="ishmael-pgr.mp4"
+    src="ishmael-pgr.gif"
     width="100%"
     alt="Ishmael Parhelion"
   />
