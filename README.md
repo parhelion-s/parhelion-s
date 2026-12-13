@@ -7,7 +7,9 @@
     </i>
   </p>
   <p>
-    <sub>ISHMAEL · PARHELION</sub>
+    <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Georgia&duration=0.0001&pause=0.0001&size=20&color=C5A6D8&center=true&vCenter=true&width=500&lines=ISHMAEL+PARHELION" />
+</p>
   </p>
   <br>
   <p>
@@ -19,8 +21,11 @@
   <br>
   <p>───────── ⋆｡°✩ ─────────</p>
   <br>
+  
   <img src="./ishmael-pgr.gif" width="1000" />
+  
   <br><br>
+  
   <p>
     <sub>
       OBSERVER · NIHil · BEYOND TIME
