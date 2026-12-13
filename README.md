@@ -21,14 +21,3 @@
   
   <img src="./ishmael-pgr.gif" width="1000" />
   
-  <br><br>
-  
-  <p>
-    <sub>
-      OBSERVER · NIHil · BEYOND TIME
-    </sub>
-  </p>
-  <p>
-    ✦ &nbsp; <i>the witness of countless civilizations</i> &nbsp; ✦
-  </p>
-</div>
