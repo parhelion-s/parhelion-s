@@ -1,10 +1,5 @@
 
 <div align="center">
-
-  <img src="https://img.shields.io/badge/✦-ISHMAEL%20PARHELION-25243b?style=flat-square" />
-
-  <br><br>
-
   <p>
     <i>
       "I've always wondered what kept that person going<br>
@@ -32,7 +27,7 @@
   <br>
 
   <img
-    src="https://media1.tenor.com/m/G0WydYUosg0AAAAd/pgr-punishing-gray-raven.gif"
+    src="ishmael-pgr.mp4"
     width="100%"
     alt="Ishmael Parhelion"
   />
