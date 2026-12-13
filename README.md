@@ -5,13 +5,10 @@
       "I've always wondered what kept that person going<br>
       in the endless spiral of life and death..."
     </i>
-  </p>
   <p>
+    <p>
     <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Praise&duration=0.0001&pause=0.0001&size=28&color=C5A6D0&center=true&vCenter=true&width=500&lines=Ishmael+Parhelion" />
-</p>
-  </p>
-  <br>
+  <img src="https://readme-typing-svg.demolab.com?font=Praise&duration=0.0001&pause=99999999999999&size=28&color=a11bee&center=true&vCenter=true&width=500&lines=Ishmael+Parhelion" />
   <p>
     <i>
       "I once believed there's no need to dive deep<br>
