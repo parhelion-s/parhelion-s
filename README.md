@@ -8,7 +8,7 @@
   <p>
     <p>
     <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Praise&duration=0.0001&pause=99999999999999&size=28&color=a11bee&center=true&vCenter=true&width=500&lines=Ishmael+Parhelion" />
+  <img src="https://readme-typing-svg.demolab.com?font=Praise&duration=0.0001&pause=99999999999999&size=28&color=bf53ff&center=true&vCenter=true&width=500&lines=Ishmael+Parhelion" />
   <p>
     <i>
       "I once believed there's no need to dive deep<br>
