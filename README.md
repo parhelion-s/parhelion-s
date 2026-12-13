@@ -8,7 +8,7 @@
   </p>
   <p>
     <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Georgia&duration=0.0001&pause=0.0001&size=20&color=C5A6D8&center=true&vCenter=true&width=500&lines=ISHMAEL+PARHELION" />
+  <img src="https://readme-typing-svg.demolab.com?font=Praise&duration=0.0001&pause=0.0001&size=28&color=C5A6D0&center=true&vCenter=true&width=500&lines=Ishmael+Parhelion" />
 </p>
   </p>
   <br>
